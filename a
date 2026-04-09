@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html>
+    <head>
+        <title>Meus Animais Favoritos</title>
+    </head>
+    <head>
+      <style>
+          h1 {
+              color: orange;
+          }
+</style>
+
+<body style="background-color: lightblue"
+    <body>
+        <h1>Meus Animais Favoritos</h1>
+        <h2>Cachorro</h2>
+        <p> O cachorro é um animal amigável e bonito, existem varias raças de cães grandes, pequenos, médios. Os caninos tem o ofato muito bom e a audição tambem.</p>
+
+        <img src="cachorro.jpg" alt="cachorro" width="500" height="300">
+
+
+        <h3>Gato</h3>
+        <p> O gatinho é muito fofo ele gosta de escalar as coisas, o jeito dele se defender normalmente é arranhando ao 'inimigos', são animais que correm em uma 
+            velocidade grande e saltam de alturas altas e nunca caem deitado sempre caem em pé.</p>
+
+            <img src="decifrar-o-que-seu-gato-quer-dizer.webp" alt="gato" width="500" height="300">
+
+
+            <h4>Lontra</h4>
+            <p>As lontras são mamíferos semiaquáticos conhecidos por sua inteligência, hábitos brincalhões e pelagem extremamente densa. Elas utilizam pedras como 
+                ferramentas para quebrar alimentos, dormem de mãos dadas para não se separarem nas correntes e têm um papel crucial no ecossistema, ajudando a cont-
+                rolar populações de ouriços-do-mar.</p>
+
+                <img src="lontra.jpg" alt="lontra" width="500" height="300">
+
+
+                <ul>
+                    <li>cachorro</li>
+                    <li>gato</li>
+                    <li>lontra</li>
+                  </ul>
+
+                  <table>
+                    <thead>
+                      <tr>
+                        <th>Animal</th>
+                        <th>Tamanho</th>
+                        <th>Doméstico</th>
+                      </tr>
+                    </thead>
+                    <tbody>
+                      <tr>
+                        <td>Cão</td>
+                        <td>Médio</td>
+                        <td>Sim</td>
+                      </tr>
+                      <tr>
+                        <td>Gato</td>
+                        <td>Pequeno</td>
+                        <td>Sim</td>
+                      </tr>
+                      <tr>
+                        <td>Lontra</td>
+                        <td>Pequeno</td>
+                        <td>Não</td>
+                      </tr>
+                    </tbody>
+                  </table>
+                  
+
+
+    </body>
+</html>
